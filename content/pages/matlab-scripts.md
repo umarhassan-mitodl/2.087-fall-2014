@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: This section provide MATLAB scripts that were used in the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: MATLAB Scripts
@@ -84,4 +82,4 @@ An example of eigenvalues and eigenvectors
 
 {{< tableclose >}}
 
-_Note to OCW Users:_ MIT OpenCourseWare does not provide student access or discounts for [MATLAB software](http://www.mathworks.com/products/matlab/). It can be purchased from The MathWorks{{< sup "®" >}}. For more information about [MATLAB Pricing and Licensing](http://www.mathworks.com/products/matlab/pricing_licensing.html?s_iid=ML2012_pricing_a#commercial_use), contact [The MathWorks](http://www.mathworks.com/index.html) directly.
+_Note to OCW Users:_ MIT OpenCourseWare does not provide student access or discounts for {{% resource_link "68763a9a-1e74-4524-9068-956cff7af979" "MATLAB software" %}}. It can be purchased from The MathWorks{{< sup "®" >}}. For more information about {{% resource_link "27f4b879-3cd8-4da8-b4fa-c962cb5a63c7" "MATLAB Pricing and Licensing" %}}, contact {{% resource_link "3fe1e56b-406f-4ded-aeea-ea44d172120d" "The MathWorks" %}} directly.

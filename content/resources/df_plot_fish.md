@@ -4,8 +4,6 @@ description: This is the special file regarding df plot fish.
 file: /courses/2-087-engineering-math-differential-equations-and-linear-algebra-fall-2014/cb7d3ebd71a5736458317c050daa6e43_df_plot_fish.m
 file_size: 1087
 file_type: text/x-objcsrc
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile

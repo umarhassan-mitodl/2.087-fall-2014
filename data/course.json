@@ -35,7 +35,6 @@
     "website": "2-087-engineering-math-differential-equations-and-linear-algebra-fall-2014"
   },
   "course_title": "Engineering Math: Differential Equations and Linear Algebra",
-  "hide_download": true,
   "course_description": "This course is about the mathematics that is most widely used in the mechanical engineering core subjects: An introduction to linear algebra and ordinary differential equations (ODEs), including general numerical approaches to solving systems of equations.\n",
   "department_numbers": [
     "2"
@@ -46,7 +45,6 @@
     "content": "c6458fa4-698f-65e3-931f-ac8ea6baa531",
     "website": "2-087-engineering-math-differential-equations-and-linear-algebra-fall-2014"
   },
-  "hide_download_original": true,
   "learning_resource_types": [
     "Exams",
     "Lecture Videos",

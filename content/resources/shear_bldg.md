@@ -4,8 +4,6 @@ description: This is the special file regarding shear bldg.
 file: /courses/2-087-engineering-math-differential-equations-and-linear-algebra-fall-2014/c75f3c9ebdc5162a85f1e2d6d2008fde_shear_bldg.m
 file_size: 1834
 file_type: text/x-objcsrc
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile

@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides the quizzes and final exam of the course along
   with study guides and practice materials.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Exams
 ocw_type: CourseSection

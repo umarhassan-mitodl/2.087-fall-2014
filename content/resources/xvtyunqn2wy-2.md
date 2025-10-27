@@ -4,8 +4,6 @@ description: ''
 file: /courses/2-087-engineering-math-differential-equations-and-linear-algebra-fall-2014/d7583607c7ec52a1a3ca22ff0a12a758_xvTYUnqn2wY.vtt
 file_size: 79155
 file_type: application/x-subrip
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile
